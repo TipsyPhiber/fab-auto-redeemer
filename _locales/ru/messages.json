@@ -35,17 +35,8 @@
   "popup_open_superhive": {
     "message": "Открыть Superhive"
   },
-  "popup_premium": {
-    "message": "Премиум"
-  },
   "popup_options": {
     "message": "Настройки"
-  },
-  "popup_premium_active": {
-    "message": "Премиум активен"
-  },
-  "options_go_premium": {
-    "message": "Активировать Премиум"
   },
   "options_section_general": {
     "message": "Общие"
@@ -99,7 +90,7 @@
     "message": "Задержка между действиями"
   },
   "options_delay_actions_desc": {
-    "message": "Миллисекунды между попытками получения (500–10000)"
+    "message": "Миллисекунды между попытками получения (100–10000)"
   },
   "options_dialog_timeout": {
     "message": "Тайм-аут диалогов"
@@ -278,86 +269,11 @@
   "options_footer": {
     "message": "Game Asset Auto Redeemer от CreosB"
   },
-  "premium_title": {
-    "message": "Премиум"
-  },
-  "premium_subtitle": {
-    "message": "Разблокируйте премиум-функции и поддержите разработку."
-  },
-  "premium_feature_history": {
-    "message": "История получения — отслеживайте и ищите все полученные ассеты"
-  },
-  "premium_feature_monthly": {
-    "message": "Ежемесячные бесплатные ассеты FAB — просматривайте и забирайте временные раздачи"
-  },
-  "premium_feature_weekly": {
-    "message": "Еженедельный бесплатный ассет Unity — просматривайте бесплатный ассет недели с промокодами"
-  },
-  "premium_feature_support": {
-    "message": "Поддержка активной разработки и будущих функций"
-  },
-  "premium_email_placeholder": {
-    "message": "Email, указанный при покупке"
-  },
-  "premium_code_placeholder": {
-    "message": "Лицензионный ключ (xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx)"
-  },
-  "premium_buy": {
-    "message": "Купить Премиум"
-  },
-  "premium_verify": {
-    "message": "Проверить"
-  },
-  "premium_status_info": {
-    "message": "Введите ваш email и лицензионный ключ для проверки."
-  },
-  "premium_status_active": {
-    "message": "Премиум активен. Спасибо!"
-  },
-  "premium_status_not_verified": {
-    "message": "Лицензия еще не подтверждена."
-  },
-  "premium_status_not_verified_check": {
-    "message": "Лицензия не подтверждена. Пожалуйста, проверьте ключ."
-  },
-  "premium_status_granted": {
-    "message": "Доступ предоставлен. Добро пожаловать в Премиум!"
-  },
-  "premium_error_required": {
-    "message": "Требуется указать email и лицензию."
-  },
-  "premium_error_email": {
-    "message": "Неверный формат email."
-  },
-  "premium_error_code": {
-    "message": "Неверный формат лицензионного ключа."
-  },
-  "premium_error_rate_limit": {
-    "message": "Слишком много попыток. Повторите попытку позже."
-  },
-  "premium_error_verify": {
-    "message": "Ошибка проверки."
-  },
-  "premium_error_unexpected": {
-    "message": "Непредвиденная ошибка. Пожалуйста, попробуйте еще раз."
-  },
-  "premium_gate_label": {
-    "message": "Премиум-функция"
-  },
-  "premium_gate_unlock": {
-    "message": "Разблокировать с Премиум"
-  },
-  "premium_active_title": {
-    "message": "Премиум активен"
-  },
   "onboarding_skip": {
     "message": "Пропустить"
   },
   "onboarding_next": {
     "message": "Далее"
-  },
-  "onboarding_go_premium": {
-    "message": "Купить Премиум"
   },
   "onboarding_get_started": {
     "message": "Начать"
@@ -403,12 +319,6 @@
   },
   "onboarding_step4_chip": {
     "message": "Локально сохраняется до 500 записей"
-  },
-  "onboarding_step5_headline": {
-    "message": "Разблокировать\nПремиум"
-  },
-  "onboarding_step5_body": {
-    "message": "Перейдите на версию <strong>Премиум</strong>, чтобы разблокировать эти функции и поддержать проект."
   },
   "onboarding_step5_feature1": {
     "message": "История получения с поиском и экспортом"
@@ -599,30 +509,6 @@
   "weekly_not_found": {
     "message": "Не удалось найти раздел бесплатных ассетов на странице."
   },
-  "premium_error_missing": {
-    "message": "Отсутствует email или код"
-  },
-  "premium_error_invalid_email": {
-    "message": "Некорректный email"
-  },
-  "premium_error_invalid_key": {
-    "message": "Неверный формат лицензионного ключа"
-  },
-  "premium_error_too_many": {
-    "message": "Слишком много попыток"
-  },
-  "premium_error_api_response": {
-    "message": "Неожиданный ответ API"
-  },
-  "premium_error_mismatch": {
-    "message": "Email и лицензионный ключ не совпадают"
-  },
-  "premium_error_check_failed": {
-    "message": "Не удалось проверить статус Премиума"
-  },
-  "premium_error_integrity": {
-    "message": "Ошибка проверки целостности данных"
-  },
   "error_no_url": {
     "message": "URL-адрес не указан"
   },
@@ -712,9 +598,6 @@
   },
   "controller_no_assets_page": {
     "message": "На этой странице нет бесплатных ассетов"
-  },
-  "premium_buy_coffee": {
-    "message": "☕ Купить мне кофе"
   },
   "status_skipped": {
     "message": "Пропущено"

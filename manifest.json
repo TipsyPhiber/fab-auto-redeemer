@@ -20,6 +20,7 @@
     "open_in_tab": true
   },
   "background": {
+    "service_worker": "src/background/service-worker.js",
     "scripts": ["src/background/service-worker.js"],
     "type": "module"
   },
@@ -31,8 +32,7 @@
   "permissions": ["storage", "unlimitedStorage", "tabs", "notifications", "alarms", "scripting"],
   "host_permissions": [
     "https://www.fab.com/*",
-    "https://assetstore.unity.com/*",
-    "https://api.lemonsqueezy.com/*"
+    "https://assetstore.unity.com/*"
   ],
   "optional_host_permissions": [
     "https://superhivemarket.com/*",

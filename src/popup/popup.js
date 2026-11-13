@@ -8,7 +8,6 @@
   var btnOpenUnity = document.getElementById('btn-open-unity');
   var btnOpenSuperhive = document.getElementById('btn-open-superhive');
   var btnOptions = document.getElementById('btn-options');
-  var btnPremium = document.getElementById('btn-premium');
 
   function t(key) {
     var ns = window.__fabGrabber && window.__fabGrabber.i18n;
@@ -42,16 +41,6 @@
   function setStatus(type, text) {
     statusIndicator.className = 'status-indicator ' + type;
     statusText.textContent = text;
-  }
-
-  async function checkPremium() {
-    try {
-      var result = await chrome.runtime.sendMessage({ type: 'GET_PREMIUM_STATUS' });
-      if (result && result.isPremium) {
-        btnPremium.classList.add('is-premium');
-        btnPremium.querySelector('span').textContent = t('popup_premium_active');
-      }
-    } catch (_) {}
   }
 
   async function markUnitySeen() {
@@ -104,13 +93,6 @@
     chrome.runtime.openOptionsPage();
   });
 
-  btnPremium.addEventListener('click', function() {
-    chrome.storage.local.set({ pendingPremiumOpen: true }, function() {
-      chrome.runtime.openOptionsPage();
-    });
-  });
-
   checkStatus();
-  checkPremium();
   chrome.runtime.sendMessage({ type: 'UPDATE_BADGE' }).catch(function() {});
 })();

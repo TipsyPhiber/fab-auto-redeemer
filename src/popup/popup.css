@@ -133,27 +133,8 @@ body {
   color: rgba(255, 255, 255, 0.8);
 }
 
-.popup-btn-premium {
-  background: linear-gradient(135deg, rgba(255, 159, 10, 0.15), rgba(255, 159, 10, 0.05));
-  border: 1px solid rgba(255, 159, 10, 0.3);
-  color: #ff9f0a;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-}
 
-.popup-btn-premium:hover {
-  background: linear-gradient(135deg, rgba(255, 159, 10, 0.25), rgba(255, 159, 10, 0.1));
-  border-color: rgba(255, 159, 10, 0.5);
-  box-shadow: 0 2px 12px rgba(255, 159, 10, 0.2);
-}
 
-.popup-btn-premium.is-premium {
-  background: linear-gradient(135deg, rgba(52, 199, 89, 0.15), rgba(52, 199, 89, 0.05));
-  border-color: rgba(52, 199, 89, 0.3);
-  color: #34c759;
-}
 
 /* Footer */
 .popup-footer {

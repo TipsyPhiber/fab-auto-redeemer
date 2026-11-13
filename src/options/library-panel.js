@@ -491,11 +491,6 @@ function init() {
     setEnabled(!!cfg[SETTING_KEY], false);
   });
 
-  // Premium gating runs before this module mounts; re-apply now that the
-  // section exists so the overlay matches the user's premium state.
-  if (window.PremiumGate && typeof window.PremiumGate.check === 'function') {
-    window.PremiumGate.check();
-  }
 }
 
 if (document.readyState === 'loading') {

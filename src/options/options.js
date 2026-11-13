@@ -11,7 +11,7 @@
 
   var DEFAULTS = {
     preferredLicense: 'professional',
-    delayBetweenActions: 2000,
+    delayBetweenActions: 400,
     maxRetries: 2,
     dialogTimeout: 10000,
     autoStart: false,
@@ -103,7 +103,7 @@
 
     var cfg = {
       preferredLicense: licenseValue,
-      delayBetweenActions: clamp(parseInt(delayInput.value, 10) || DEFAULTS.delayBetweenActions, 500, 10000),
+      delayBetweenActions: clamp(parseInt(delayInput.value, 10) || DEFAULTS.delayBetweenActions, 100, 10000),
       maxRetries: clamp(parseInt(retriesInput.value, 10) || DEFAULTS.maxRetries, 0, 5),
       dialogTimeout: clamp(parseInt(timeoutInput.value, 10) || DEFAULTS.dialogTimeout, 3000, 30000),
       autoStart: autostartToggle.checked,
@@ -271,36 +271,6 @@
   }
   refreshShPermission();
 
-  // ── Premium gating ──────────────────────────────────────────
-  if (window.PremiumGate) {
-    window.PremiumGate.check();
-  }
-
-  var headerPremiumBtn = document.getElementById('header-premium-btn');
-  if (headerPremiumBtn) {
-    headerPremiumBtn.addEventListener('click', function() {
-      if (window.PremiumGate) window.PremiumGate.open();
-    });
-  }
-
-  chrome.runtime.onMessage.addListener(function(msg) {
-    if (msg && msg.type === 'PREMIUM_STATUS_UPDATED') {
-      if (window.PremiumGate) window.PremiumGate.check();
-    }
-    if (msg && msg.type === 'OPEN_PREMIUM_MODAL') {
-      if (window.PremiumGate) window.PremiumGate.open();
-    }
-  });
-
-  try {
-    var premiumPort = chrome.runtime.connect({ name: 'premium-status' });
-    premiumPort.onMessage.addListener(function(msg) {
-      if (msg && msg.type === 'PREMIUM_STATUS_UPDATED') {
-        if (window.PremiumGate) window.PremiumGate.check();
-      }
-    });
-  } catch (_) {}
-
   // ── Onboarding ─────────────────────────────────────────────
   var onboardingOverlay = document.getElementById('onboarding-overlay');
 
@@ -330,21 +300,10 @@
     if (e.data.type === 'ONBOARDING_COMPLETE' || e.data.type === 'ONBOARDING_SKIP') {
       hideOnboarding();
     }
-    if (e.data.type === 'OPEN_PREMIUM') {
-      hideOnboarding();
-      setTimeout(function() {
-        if (window.PremiumGate) window.PremiumGate.open();
-      }, 350);
-    }
   });
 
   try {
-    chrome.storage.local.get(['onboardingShown', 'pendingPremiumOpen'], function(result) {
-      if (result.pendingPremiumOpen) {
-        chrome.storage.local.remove('pendingPremiumOpen');
-        if (window.PremiumGate) window.PremiumGate.open();
-        return;
-      }
+    chrome.storage.local.get(['onboardingShown'], function(result) {
       if (!result.onboardingShown) {
         showOnboarding();
       }

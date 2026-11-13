@@ -21,13 +21,6 @@
           <h1 data-i18n="manifest_name">Game Asset Auto Redeemer</h1>
         </div>
         <div class="header-right">
-          <button class="header-premium-btn" id="header-premium-btn"
-            data-i18n-title="options_go_premium">
-            <svg width="16" height="16" viewBox="0 0 24 24"
-              fill="currentColor"><path
-                d="M12 2l3.09 6.26L22 9.27l-5 4.88L18.18 22 12 18.8 5.82 22 7 14.15l-5-4.88 6.91-1.01L12 2z" /></svg>
-            <span data-i18n="popup_premium">Premium</span>
-          </button>
           <span class="options-version">v1.0.0</span>
         </div>
       </header>
@@ -140,8 +133,8 @@
               claim attempt (500–10000)</span>
           </div>
           <div class="option-control">
-            <input type="number" id="opt-delay" class="option-input" min="500"
-              max="10000" step="500" value="2000">
+            <input type="number" id="opt-delay" class="option-input" min="100"
+              max="10000" step="100" value="400">
           </div>
         </div>
 
@@ -623,7 +616,6 @@
     </div>
 
     <script src="../shared/i18n.js"></script>
-    <script src="premium.js"></script>
     <script src="options.js"></script>
     <script type="module" src="library-panel.js"></script>
     <script type="module" src="unity-library-panel.js"></script>

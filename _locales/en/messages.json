@@ -35,17 +35,8 @@
   "popup_open_superhive": {
     "message": "Open Superhive"
   },
-  "popup_premium": {
-    "message": "Premium"
-  },
   "popup_options": {
     "message": "Options"
-  },
-  "popup_premium_active": {
-    "message": "Premium Active"
-  },
-  "options_go_premium": {
-    "message": "Go Premium"
   },
   "options_section_general": {
     "message": "General"
@@ -99,7 +90,7 @@
     "message": "Delay Between Actions"
   },
   "options_delay_actions_desc": {
-    "message": "Milliseconds between each claim attempt (500–10000)"
+    "message": "Milliseconds between each claim attempt (100–10000)"
   },
   "options_dialog_timeout": {
     "message": "Dialog Timeout"
@@ -299,86 +290,11 @@
   "options_footer": {
     "message": "Game Asset Auto Redeemer by CreosB"
   },
-  "premium_title": {
-    "message": "Premium"
-  },
-  "premium_subtitle": {
-    "message": "Unlock premium features and support development."
-  },
-  "premium_feature_history": {
-    "message": "Claim History — Track and search all your claimed assets"
-  },
-  "premium_feature_monthly": {
-    "message": "FAB Monthly Free Assets — View and claim limited-time free assets"
-  },
-  "premium_feature_weekly": {
-    "message": "Unity Weekly Free Asset — See this week's free asset with coupon codes"
-  },
-  "premium_feature_support": {
-    "message": "Support ongoing development & future features"
-  },
-  "premium_email_placeholder": {
-    "message": "Email used at checkout"
-  },
-  "premium_code_placeholder": {
-    "message": "License key (xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx)"
-  },
-  "premium_buy": {
-    "message": "Go Premium"
-  },
-  "premium_verify": {
-    "message": "Verify"
-  },
-  "premium_status_info": {
-    "message": "Enter your email and license key to verify."
-  },
-  "premium_status_active": {
-    "message": "Premium active. Thank you!"
-  },
-  "premium_status_not_verified": {
-    "message": "License not verified yet."
-  },
-  "premium_status_not_verified_check": {
-    "message": "License not verified. Please check your key."
-  },
-  "premium_status_granted": {
-    "message": "Access granted. Welcome to Premium!"
-  },
-  "premium_error_required": {
-    "message": "Email and license are required."
-  },
-  "premium_error_email": {
-    "message": "Invalid email format."
-  },
-  "premium_error_code": {
-    "message": "Invalid license key format."
-  },
-  "premium_error_rate_limit": {
-    "message": "Too many attempts. Try again later."
-  },
-  "premium_error_verify": {
-    "message": "Verification failed."
-  },
-  "premium_error_unexpected": {
-    "message": "Unexpected error. Please try again."
-  },
-  "premium_gate_label": {
-    "message": "Premium feature"
-  },
-  "premium_gate_unlock": {
-    "message": "Unlock with Premium"
-  },
-  "premium_active_title": {
-    "message": "Premium Active"
-  },
   "onboarding_skip": {
     "message": "Skip"
   },
   "onboarding_next": {
     "message": "Next"
-  },
-  "onboarding_go_premium": {
-    "message": "Go Premium"
   },
   "onboarding_get_started": {
     "message": "Get Started"
@@ -424,12 +340,6 @@
   },
   "onboarding_step4_chip": {
     "message": "Up to 500 records saved locally"
-  },
-  "onboarding_step5_headline": {
-    "message": "Unlock\nPremium"
-  },
-  "onboarding_step5_body": {
-    "message": "Upgrade to <strong>Premium</strong> to unlock these features and support development."
   },
   "onboarding_step5_feature1": {
     "message": "Claim History with search & export"
@@ -620,30 +530,6 @@
   "weekly_not_found": {
     "message": "Could not find free asset section on page."
   },
-  "premium_error_missing": {
-    "message": "Missing email or code"
-  },
-  "premium_error_invalid_email": {
-    "message": "Invalid email"
-  },
-  "premium_error_invalid_key": {
-    "message": "Invalid license key format"
-  },
-  "premium_error_too_many": {
-    "message": "Too many attempts"
-  },
-  "premium_error_api_response": {
-    "message": "Unexpected API response"
-  },
-  "premium_error_mismatch": {
-    "message": "Email and license key mismatch"
-  },
-  "premium_error_check_failed": {
-    "message": "Failed to check premium status"
-  },
-  "premium_error_integrity": {
-    "message": "Data integrity check failed"
-  },
   "error_no_url": {
     "message": "No URL provided"
   },
@@ -733,9 +619,6 @@
   },
   "controller_no_assets_page": {
     "message": "No free assets on this page"
-  },
-  "premium_buy_coffee": {
-    "message": "☕ Buy Me a Coffee"
   },
   "status_skipped": {
     "message": "Skipped"

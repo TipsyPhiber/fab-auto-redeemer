@@ -35,17 +35,8 @@
   "popup_open_superhive": {
     "message": "Apri Superhive"
   },
-  "popup_premium": {
-    "message": "Premium"
-  },
   "popup_options": {
     "message": "Opzioni"
-  },
-  "popup_premium_active": {
-    "message": "Premium attivo"
-  },
-  "options_go_premium": {
-    "message": "Passa a Premium"
   },
   "options_section_general": {
     "message": "Generale"
@@ -99,7 +90,7 @@
     "message": "Ritardo tra le azioni"
   },
   "options_delay_actions_desc": {
-    "message": "Millisecondi tra un tentativo e l'altro (500–10000)"
+    "message": "Millisecondi tra un tentativo e l'altro (100–10000)"
   },
   "options_dialog_timeout": {
     "message": "Timeout finestre di dialogo"
@@ -278,86 +269,11 @@
   "options_footer": {
     "message": "Game Asset Auto Redeemer di CreosB"
   },
-  "premium_title": {
-    "message": "Premium"
-  },
-  "premium_subtitle": {
-    "message": "Sblocca le funzionalità premium e supporta lo sviluppo."
-  },
-  "premium_feature_history": {
-    "message": "Cronologia riscatti — Tieni traccia e cerca tutti gli asset riscattati"
-  },
-  "premium_feature_monthly": {
-    "message": "Asset gratuiti mensili FAB — Visualizza e riscatta gli asset gratuiti a tempo"
-  },
-  "premium_feature_weekly": {
-    "message": "Asset gratuito settimanale Unity — Vedi l'asset gratuito della settimana con i codici coupon"
-  },
-  "premium_feature_support": {
-    "message": "Supporta lo sviluppo continuo e le funzionalità future"
-  },
-  "premium_email_placeholder": {
-    "message": "Email usata al momento dell'acquisto"
-  },
-  "premium_code_placeholder": {
-    "message": "Chiave di licenza (xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx)"
-  },
-  "premium_buy": {
-    "message": "Passa a Premium"
-  },
-  "premium_verify": {
-    "message": "Verifica"
-  },
-  "premium_status_info": {
-    "message": "Inserisci la tua email e la chiave di licenza per verificare."
-  },
-  "premium_status_active": {
-    "message": "Premium attivo. Grazie!"
-  },
-  "premium_status_not_verified": {
-    "message": "Licenza non ancora verificata."
-  },
-  "premium_status_not_verified_check": {
-    "message": "Licenza non verificata. Controlla la tua chiave."
-  },
-  "premium_status_granted": {
-    "message": "Accesso concesso. Benvenuto in Premium!"
-  },
-  "premium_error_required": {
-    "message": "Email e licenza sono obbligatorie."
-  },
-  "premium_error_email": {
-    "message": "Formato email non valido."
-  },
-  "premium_error_code": {
-    "message": "Formato chiave di licenza non valido."
-  },
-  "premium_error_rate_limit": {
-    "message": "Troppi tentativi. Riprova più tardi."
-  },
-  "premium_error_verify": {
-    "message": "Verifica fallita."
-  },
-  "premium_error_unexpected": {
-    "message": "Errore imprevisto. Riprova."
-  },
-  "premium_gate_label": {
-    "message": "Funzionalità premium"
-  },
-  "premium_gate_unlock": {
-    "message": "Sblocca con Premium"
-  },
-  "premium_active_title": {
-    "message": "Premium attivo"
-  },
   "onboarding_skip": {
     "message": "Salta"
   },
   "onboarding_next": {
     "message": "Avanti"
-  },
-  "onboarding_go_premium": {
-    "message": "Passa a Premium"
   },
   "onboarding_get_started": {
     "message": "Inizia"
@@ -403,12 +319,6 @@
   },
   "onboarding_step4_chip": {
     "message": "Fino a 500 record salvati localmente"
-  },
-  "onboarding_step5_headline": {
-    "message": "Sblocca il Premium"
-  },
-  "onboarding_step5_body": {
-    "message": "Passa a <strong>Premium</strong> per sbloccare queste funzionalità e supportare lo sviluppo."
   },
   "onboarding_step5_feature1": {
     "message": "Cronologia riscatti con ricerca ed esportazione"
@@ -599,30 +509,6 @@
   "weekly_not_found": {
     "message": "Impossibile trovare la sezione asset gratuito sulla pagina."
   },
-  "premium_error_missing": {
-    "message": "Email o codice mancante"
-  },
-  "premium_error_invalid_email": {
-    "message": "Email non valida"
-  },
-  "premium_error_invalid_key": {
-    "message": "Formato chiave di licenza non valido"
-  },
-  "premium_error_too_many": {
-    "message": "Troppi tentativi"
-  },
-  "premium_error_api_response": {
-    "message": "Risposta API inaspettata"
-  },
-  "premium_error_mismatch": {
-    "message": "Email e chiave di licenza non corrispondono"
-  },
-  "premium_error_check_failed": {
-    "message": "Verifica dello stato premium fallita"
-  },
-  "premium_error_integrity": {
-    "message": "Controllo di integrità dei dati fallito"
-  },
   "error_no_url": {
     "message": "Nessun URL fornito"
   },
@@ -712,9 +598,6 @@
   },
   "controller_no_assets_page": {
     "message": "Nessun asset gratuito in questa pagina"
-  },
-  "premium_buy_coffee": {
-    "message": "☕ Offrimi un caffè"
   },
   "status_skipped": {
     "message": "Saltato"

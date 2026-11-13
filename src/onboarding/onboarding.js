@@ -57,10 +57,6 @@
     postToParent('ONBOARDING_COMPLETE');
   });
 
-  document.getElementById('goPremiumBtn').addEventListener('click', function() {
-    postToParent('OPEN_PREMIUM');
-  });
-
   document.addEventListener('keydown', function(e) {
     if (e.key === 'ArrowRight' || e.key === 'ArrowDown') goTo(current + 1);
     if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') goTo(current - 1);

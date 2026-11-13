@@ -35,17 +35,8 @@
   "popup_open_superhive": {
     "message": "打开 Superhive"
   },
-  "popup_premium": {
-    "message": "高级版"
-  },
   "popup_options": {
     "message": "设置"
-  },
-  "popup_premium_active": {
-    "message": "高级版已激活"
-  },
-  "options_go_premium": {
-    "message": "升级到高级版"
   },
   "options_section_general": {
     "message": "常规"
@@ -99,7 +90,7 @@
     "message": "操作间延迟"
   },
   "options_delay_actions_desc": {
-    "message": "每次尝试领取之间的延迟毫秒数 (500–10000)"
+    "message": "每次尝试领取之间的延迟毫秒数 (100–10000)"
   },
   "options_dialog_timeout": {
     "message": "对话框超时时间"
@@ -278,86 +269,11 @@
   "options_footer": {
     "message": "Game Asset Auto Redeemer - 由 CreosB 开发"
   },
-  "premium_title": {
-    "message": "高级版"
-  },
-  "premium_subtitle": {
-    "message": "解锁高级版功能并支持开发。"
-  },
-  "premium_feature_history": {
-    "message": "领取历史 — 追踪并搜索您所有已领取的资源"
-  },
-  "premium_feature_monthly": {
-    "message": "FAB 每月免费资源 — 查看并领取限时免费资源"
-  },
-  "premium_feature_weekly": {
-    "message": "Unity 每周免费资源 — 查看本周免费资源及优惠码"
-  },
-  "premium_feature_support": {
-    "message": "支持持续开发与后续功能"
-  },
-  "premium_email_placeholder": {
-    "message": "结账时使用的电子邮箱"
-  },
-  "premium_code_placeholder": {
-    "message": "许可密钥 (xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx)"
-  },
-  "premium_buy": {
-    "message": "升级到高级版"
-  },
-  "premium_verify": {
-    "message": "验证"
-  },
-  "premium_status_info": {
-    "message": "输入您的电子邮箱和许可密钥以进行验证。"
-  },
-  "premium_status_active": {
-    "message": "高级版已激活。非常感谢您的支持！"
-  },
-  "premium_status_not_verified": {
-    "message": "许可证尚未验证。"
-  },
-  "premium_status_not_verified_check": {
-    "message": "许可证验证失败。请检查您的密钥。"
-  },
-  "premium_status_granted": {
-    "message": "已授予访问权限。欢迎使用高级版！"
-  },
-  "premium_error_required": {
-    "message": "需要电子邮箱和许可证。"
-  },
-  "premium_error_email": {
-    "message": "电子邮箱格式无效。"
-  },
-  "premium_error_code": {
-    "message": "许可密钥格式无效。"
-  },
-  "premium_error_rate_limit": {
-    "message": "尝试次数过多。请稍后再试。"
-  },
-  "premium_error_verify": {
-    "message": "验证失败。"
-  },
-  "premium_error_unexpected": {
-    "message": "发生非预期错误。请重试。"
-  },
-  "premium_gate_label": {
-    "message": "高级版功能"
-  },
-  "premium_gate_unlock": {
-    "message": "升级高级版解锁"
-  },
-  "premium_active_title": {
-    "message": "高级版已激活"
-  },
   "onboarding_skip": {
     "message": "跳过"
   },
   "onboarding_next": {
     "message": "下一步"
-  },
-  "onboarding_go_premium": {
-    "message": "升级到高级版"
   },
   "onboarding_get_started": {
     "message": "开始使用"
@@ -403,12 +319,6 @@
   },
   "onboarding_step4_chip": {
     "message": "本地最多保存 500 条记录"
-  },
-  "onboarding_step5_headline": {
-    "message": "解锁\n高级版"
-  },
-  "onboarding_step5_body": {
-    "message": "升级至<strong>高级版</strong>以解锁这些功能并支持后续开发。"
   },
   "onboarding_step5_feature1": {
     "message": "带搜索和导出功能的领取历史"
@@ -599,30 +509,6 @@
   "weekly_not_found": {
     "message": "无法在页面上找到免费资源板块。"
   },
-  "premium_error_missing": {
-    "message": "缺少电子邮箱或密码"
-  },
-  "premium_error_invalid_email": {
-    "message": "无效的电子邮箱"
-  },
-  "premium_error_invalid_key": {
-    "message": "无效的许可密钥格式"
-  },
-  "premium_error_too_many": {
-    "message": "尝试次数过多"
-  },
-  "premium_error_api_response": {
-    "message": "非预期的 API 响应"
-  },
-  "premium_error_mismatch": {
-    "message": "电子邮箱与许可密钥不匹配"
-  },
-  "premium_error_check_failed": {
-    "message": "检查高级版状态失败"
-  },
-  "premium_error_integrity": {
-    "message": "数据完整性检查失败"
-  },
   "error_no_url": {
     "message": "未提供 URL"
   },
@@ -712,9 +598,6 @@
   },
   "controller_no_assets_page": {
     "message": "此页面没有免费资产"
-  },
-  "premium_buy_coffee": {
-    "message": "☕ 请我喝杯咖啡"
   },
   "status_skipped": {
     "message": "已跳过"

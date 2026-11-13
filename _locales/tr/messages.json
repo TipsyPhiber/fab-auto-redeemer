@@ -35,17 +35,8 @@
   "popup_open_superhive": {
     "message": "Superhive'ı aç"
   },
-  "popup_premium": {
-    "message": "Premium"
-  },
   "popup_options": {
     "message": "Seçenekler"
-  },
-  "popup_premium_active": {
-    "message": "Premium Aktif"
-  },
-  "options_go_premium": {
-    "message": "Premium'a Geç"
   },
   "options_section_general": {
     "message": "Genel"
@@ -99,7 +90,7 @@
     "message": "İşlemler Arası Gecikme"
   },
   "options_delay_actions_desc": {
-    "message": "Her talep girişimi arasındaki milisaniye cinsinden süre (500–10000)"
+    "message": "Her talep girişimi arasındaki milisaniye cinsinden süre (100–10000)"
   },
   "options_dialog_timeout": {
     "message": "Pencere Zaman Aşımı"
@@ -278,86 +269,11 @@
   "options_footer": {
     "message": "CreosB tarafından geliştirilen Game Asset Auto Redeemer"
   },
-  "premium_title": {
-    "message": "Premium"
-  },
-  "premium_subtitle": {
-    "message": "Premium özelliklerin kilidini açın ve geliştirmeyi destekleyin."
-  },
-  "premium_feature_history": {
-    "message": "Talep Geçmişi — Talep ettiğiniz tüm varlıkları takip edin ve arayın"
-  },
-  "premium_feature_monthly": {
-    "message": "FAB Aylık Ücretsiz Varlıkları — Süreli ücretsiz varlıkları görüntüleyin ve talep edin"
-  },
-  "premium_feature_weekly": {
-    "message": "Unity Haftalık Ücretsiz Varlığı — Kupon kodlarıyla bu haftanın ücretsiz varlığını görün"
-  },
-  "premium_feature_support": {
-    "message": "Devam eden geliştirmeleri ve gelecekteki özellikleri destekleyin"
-  },
-  "premium_email_placeholder": {
-    "message": "Ödeme sırasında kullanılan e-posta"
-  },
-  "premium_code_placeholder": {
-    "message": "Lisans anahtarı (xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx)"
-  },
-  "premium_buy": {
-    "message": "Premium'a Geç"
-  },
-  "premium_verify": {
-    "message": "Doğrula"
-  },
-  "premium_status_info": {
-    "message": "Doğrulamak için e-posta adresinizi ve lisans anahtarınızı girin."
-  },
-  "premium_status_active": {
-    "message": "Premium aktif. Teşekkürler!"
-  },
-  "premium_status_not_verified": {
-    "message": "Lisans henüz doğrulanmadı."
-  },
-  "premium_status_not_verified_check": {
-    "message": "Lisans doğrulanmadı. Lütfen anahtarınızı kontrol edin."
-  },
-  "premium_status_granted": {
-    "message": "Erişim sağlandı. Premium'a hoş geldiniz!"
-  },
-  "premium_error_required": {
-    "message": "E-posta ve lisans gereklidir."
-  },
-  "premium_error_email": {
-    "message": "Geçersiz e-posta biçimi."
-  },
-  "premium_error_code": {
-    "message": "Geçersiz lisans anahtarı biçimi."
-  },
-  "premium_error_rate_limit": {
-    "message": "Çok fazla deneme yapıldı. Daha sonra tekrar deneyin."
-  },
-  "premium_error_verify": {
-    "message": "Doğrulama başarısız oldu."
-  },
-  "premium_error_unexpected": {
-    "message": "Beklenmeyen bir hata oluştu. Lütfen tekrar deneyin."
-  },
-  "premium_gate_label": {
-    "message": "Premium özellik"
-  },
-  "premium_gate_unlock": {
-    "message": "Premium ile Kilidi Aç"
-  },
-  "premium_active_title": {
-    "message": "Premium Aktif"
-  },
   "onboarding_skip": {
     "message": "Atla"
   },
   "onboarding_next": {
     "message": "Sonraki"
-  },
-  "onboarding_go_premium": {
-    "message": "Premium'a Geç"
   },
   "onboarding_get_started": {
     "message": "Başlayın"
@@ -403,12 +319,6 @@
   },
   "onboarding_step4_chip": {
     "message": "Yerel olarak 500 adede kadar kayıt saklanır"
-  },
-  "onboarding_step5_headline": {
-    "message": "Premium'un\nKilidini Açın"
-  },
-  "onboarding_step5_body": {
-    "message": "Bu özelliklerin kilidini açmak ve geliştirmeyi desteklemek için <strong>Premium</strong>'a yükseltin."
   },
   "onboarding_step5_feature1": {
     "message": "Arama ve dışa aktarma özellikli Talep Geçmişi"
@@ -599,30 +509,6 @@
   "weekly_not_found": {
     "message": "Sayfada ücretsiz varlık bölümü bulunamadı."
   },
-  "premium_error_missing": {
-    "message": "E-posta veya kod eksik"
-  },
-  "premium_error_invalid_email": {
-    "message": "Geçersiz e-posta"
-  },
-  "premium_error_invalid_key": {
-    "message": "Geçersiz lisans anahtarı biçimi"
-  },
-  "premium_error_too_many": {
-    "message": "Çok fazla deneme"
-  },
-  "premium_error_api_response": {
-    "message": "Beklenmeyen API yanıtı"
-  },
-  "premium_error_mismatch": {
-    "message": "E-posta ve lisans anahtarı eşleşmiyor"
-  },
-  "premium_error_check_failed": {
-    "message": "Premium durumu kontrol edilemedi"
-  },
-  "premium_error_integrity": {
-    "message": "Veri bütünlüğü kontrolü başarısız oldu"
-  },
   "error_no_url": {
     "message": "URL belirtilmedi"
   },
@@ -712,9 +598,6 @@
   },
   "controller_no_assets_page": {
     "message": "Bu sayfada ücretsiz varlık yok"
-  },
-  "premium_buy_coffee": {
-    "message": "☕ Kahve Ismarla"
   },
   "status_skipped": {
     "message": "Atlandı"
