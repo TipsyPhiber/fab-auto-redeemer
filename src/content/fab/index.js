@@ -36,6 +36,15 @@
         state.assetsTotal = cards.length;
         createIslandOnce();
         utils.log('Found ' + cards.length + ' free asset(s).');
+
+        if (config.autoStart && !state.isRunning) {
+          utils.log('[AutoStart] Auto-starting claim process on initial page load...');
+          setTimeout(function() {
+            if (!state.isRunning && state.assetsFound.length > 0) {
+              ns.controller.start('fab', ns.assetProcessor.processAllAssets);
+            }
+          }, 1500);
+        }
       }
     }, 1000);
 
@@ -123,6 +132,15 @@
     state.statusText = cards.length > 0
       ? t('controller_assets_found', String(cards.length))
       : t('controller_no_assets_page');
+
+    if (config.autoStart && cards.length > 0 && !state.isRunning) {
+      utils.log('[AutoStart] Auto-starting claim process after page navigation...');
+      setTimeout(function() {
+        if (!state.isRunning && state.assetsFound.length > 0) {
+          ns.controller.start('fab', ns.assetProcessor.processAllAssets);
+        }
+      }, 1500);
+    }
   }
 
   if (document.readyState === 'loading') {

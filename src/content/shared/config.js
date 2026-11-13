@@ -4,7 +4,8 @@
 
   var DEFAULTS = {
     preferredLicense: 'professional',
-    delayBetweenActions: 2000,
+    skipLicenseChoice: false,
+    delayBetweenActions: 400,
     maxRetries: 2,
     dialogTimeout: 10000,
     autoStart: false,

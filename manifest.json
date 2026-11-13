@@ -20,8 +20,13 @@
     "open_in_tab": true
   },
   "background": {
-    "service_worker": "src/background/service-worker.js",
+    "scripts": ["src/background/service-worker.js"],
     "type": "module"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "game-asset-auto-redeemer@creosb.local"
+    }
   },
   "permissions": ["storage", "unlimitedStorage", "tabs", "notifications", "alarms", "scripting"],
   "host_permissions": [

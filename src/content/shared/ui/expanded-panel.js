@@ -44,6 +44,10 @@
           '<button class="fab-grab-btn fab-grab-btn-secondary" id="fab-grab-refresh">' + t('panel_refresh') + '</button>' +
         '</div>' +
 
+        '<div class="fab-grab-controls fab-grab-fab-only" style="margin-top: 8px;">' +
+          '<button class="fab-grab-btn fab-grab-btn-primary" id="fab-grab-turbo" style="width: 100%; background: linear-gradient(135deg, #f39c12, #e67e22); border: none; font-weight: bold; cursor: pointer; padding: 8px 12px; border-radius: 6px; color: white;">⚡ Turbo Claim (Parallel API)</button>' +
+        '</div>' +
+
         '<div class="fab-grab-controls fab-grab-superhive-only" id="fab-grab-superhive-postcart" style="display:none;">' +
           '<a class="fab-grab-btn fab-grab-btn-primary" id="fab-grab-superhive-cart" href="' + cartUrl() + '" target="_blank" rel="noopener">' + t('panel_superhive_go_to_cart') + '</a>' +
           '<button class="fab-grab-btn fab-grab-btn-primary" id="fab-grab-superhive-cart-loaded" style="display:none;">' + t('panel_superhive_cart_loaded') + '</button>' +
@@ -78,13 +82,23 @@
               '<select class="fab-grab-select" id="fab-grab-license">' +
                 '<option value="personal">' + t('options_personal') + '</option>' +
                 '<option value="professional" selected>' + t('options_professional') + '</option>' +
+                '<option value="skip">Skip (Do not claim)</option>' +
               '</select>' +
+            '</div>' +
+          '</div>' +
+          '<div class="fab-grab-config-row fab-grab-fab-only">' +
+            '<span class="fab-grab-config-label">Skip license choice</span>' +
+            '<div class="fab-grab-config-value">' +
+              '<label class="fab-grab-toggle">' +
+                '<input type="checkbox" id="fab-grab-skip-license">' +
+                '<span class="fab-grab-toggle-slider"></span>' +
+              '</label>' +
             '</div>' +
           '</div>' +
           '<div class="fab-grab-config-row">' +
             '<span class="fab-grab-config-label">' + t('panel_delay') + '</span>' +
             '<div class="fab-grab-config-value">' +
-              '<input type="number" class="fab-grab-input" id="fab-grab-delay" min="500" max="10000" step="500" value="2000">' +
+              '<input type="number" class="fab-grab-input" id="fab-grab-delay" min="100" max="10000" step="100" value="400">' +
             '</div>' +
           '</div>' +
           '<div class="fab-grab-config-row fab-grab-fab-only">' +
@@ -217,6 +231,7 @@
     _stopBtn = panel.querySelector('#fab-grab-stop');
     var refreshBtn = panel.querySelector('#fab-grab-refresh');
     var licenseSelect = panel.querySelector('#fab-grab-license');
+    var skipLicenseCheckbox = panel.querySelector('#fab-grab-skip-license');
     var delayInput = panel.querySelector('#fab-grab-delay');
     var autoStartCheckbox = panel.querySelector('#fab-grab-auto-start');
     var maxRetriesInput = panel.querySelector('#fab-grab-max-retries');
@@ -278,6 +293,17 @@
     if (_stopBtn) {
       _stopBtn.addEventListener('click', function() {
         if (ns.controller) ns.controller.stop();
+        state.shouldStop = true;
+        updateButtonStates();
+      });
+    }
+
+    var turboBtn = panel.querySelector('#fab-grab-turbo');
+    if (turboBtn) {
+      turboBtn.addEventListener('click', function() {
+        if (ns.assetProcessor && ns.assetProcessor.runTurboClaim) {
+          ns.assetProcessor.runTurboClaim();
+        }
         updateButtonStates();
       });
     }
@@ -301,7 +327,12 @@
     if (autoStartCheckbox) {
       autoStartCheckbox.checked = !!config.autoStart;
       autoStartCheckbox.addEventListener('change', function() {
-        ns.saveConfig({ autoStart: autoStartCheckbox.checked });
+        var enabled = autoStartCheckbox.checked;
+        ns.saveConfig({ autoStart: enabled });
+        if (enabled && !state.isRunning && state.assetsFound && state.assetsFound.length > 0) {
+          utils.log('[AutoStart] Auto-start turned on, starting claims...');
+          ns.controller.start(state.currentSite || 'fab', ns.assetProcessor.processAllAssets);
+        }
       });
     }
 
@@ -329,6 +360,13 @@
       licenseSelect.value = config.preferredLicense || 'professional';
       licenseSelect.addEventListener('change', function() {
         ns.saveConfig({ preferredLicense: licenseSelect.value });
+      });
+    }
+
+    if (skipLicenseCheckbox) {
+      skipLicenseCheckbox.checked = !!config.skipLicenseChoice;
+      skipLicenseCheckbox.addEventListener('change', function() {
+        ns.saveConfig({ skipLicenseChoice: skipLicenseCheckbox.checked });
       });
     }
 
@@ -486,6 +524,7 @@
       if (maxRetriesInput) maxRetriesInput.value = cfg.maxRetries != null ? cfg.maxRetries : 2;
       if (dialogTimeoutInput) dialogTimeoutInput.value = cfg.dialogTimeout || 10000;
       if (licenseSelect) licenseSelect.value = cfg.preferredLicense || 'professional';
+      if (skipLicenseCheckbox) skipLicenseCheckbox.checked = !!cfg.skipLicenseChoice;
       if (hideOwnedCheckbox) hideOwnedCheckbox.checked = cfg.hideOwnedAssets !== false;
       if (claimHistoryCheckbox) claimHistoryCheckbox.checked = cfg.claimHistoryEnabled !== false;
       if (unityDelayInput) unityDelayInput.value = cfg.unityDelayBetweenProducts || 500;
@@ -507,6 +546,8 @@
   function updateButtonStates() {
     if (_startBtn) _startBtn.disabled = state.isRunning;
     if (_stopBtn) _stopBtn.disabled = !state.isRunning;
+    var turboBtn = _panelRef ? _panelRef.querySelector('#fab-grab-turbo') : null;
+    if (turboBtn) turboBtn.disabled = state.isRunning;
     // Superhive "Go to cart" link: show only after a run with at least one
     // item added, while not currently running. The host visibility is also
     // gated by the .fab-grab-superhive-only class handled above.

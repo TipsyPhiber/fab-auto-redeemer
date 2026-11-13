@@ -167,7 +167,7 @@
   ];
 
   // Pages that exist on fab.com but never contain claimable catalog cards.
-  var NON_CATALOG = /^\/(library|cart|checkout|orders?|downloads?|purchases?|account|settings|profile|messages|notifications|sellers?|publishers?|studio|dashboard|legal|help|support|about|careers|blog)(\/|$)/i;
+  var NON_CATALOG = /^\/(library|cart|checkout|orders?|downloads?|purchases?|account|settings|profile|messages|notifications|studio|dashboard|legal|help|support|about|careers|blog)(\/|$)/i;
 
   function catalogPath() {
     var path = window.location.pathname || '/';
